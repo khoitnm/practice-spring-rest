@@ -45,3 +45,6 @@ springboot-batch-partition-fileinput/gradlew\.bat
 /pro06-request-with-jwt/response02.json
 /pro06-request-with-jwt/special_diff_case/
 /pro06-request-with-jwt/diff/
+
+# private names for scripts/check_portability.py
+.skill-lint-private-terms
